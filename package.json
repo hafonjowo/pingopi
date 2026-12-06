@@ -1,0 +1,14 @@
+{
+  "name": "pingopi",
+  "version": "1.0.0",
+  "description": "Pingopi Cafe — Website pemesanan kopi & makanan dari meja, bayar QRIS, portal admin & database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "tsc -p pingopi",
+    "dev": "node server.js"
+  },
+  "keywords": ["coffee", "ordering", "cafe", "qris", "admin", "restaurant"],
+  "author": "Pingopi Cafe",
+  "license": "ISC"
+}
